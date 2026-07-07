@@ -8,7 +8,7 @@ declare(strict_types=1);
  * Description: Provides a shared Aura Session instance via a filter hook, enabling other plugins to utilize this instance for managing sessions securely.
  * Author: Yard | Digital Agency
  * Author URI: https://www.yard.nl
- * Version: 1.0.0
+ * Version: 1.0.1
  * License: GPL3.0
  * License URI: https://www.gnu.org/licenses/gpl-3.0.txt
  */
