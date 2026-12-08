@@ -28,6 +28,7 @@ function create_session_instance()
 		$session->setCookieParams([
 			'secure' => true,
 			'httponly' => true,
+			'samesite' => 'Lax',
 		]);
 	} catch (\Exception) {
 		$session = null;
